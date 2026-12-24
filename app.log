@@ -1,0 +1,344 @@
+2026-12-23 02:47:27,995 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-23 02:47:27,995 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-23 02:47:36,537 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:47:36] "GET /login HTTP/1.1" 200 -
+2026-12-23 02:47:36,758 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:47:36] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-12-23 02:47:36,772 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:47:36] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-23 02:47:36,773 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:47:36] "GET /static/js/auth.js HTTP/1.1" 200 -
+2026-12-23 02:47:37,698 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:47:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-12-23 02:48:46,040 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:48:46] "GET /register HTTP/1.1" 200 -
+2026-12-23 02:48:46,075 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:48:46] "[36mGET /static/js/auth.js HTTP/1.1[0m" 304 -
+2026-12-23 02:48:46,076 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:48:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 02:48:46,079 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:48:46] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 02:49:29,441 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:49:29] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 201 -
+2026-12-23 02:49:29,480 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:49:29] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 02:49:29,505 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:49:29] "GET /static/js/board.js HTTP/1.1" 200 -
+2026-12-23 02:49:29,511 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:49:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 02:49:29,515 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:49:29] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 02:49:29,550 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:49:29] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 02:49:50,692 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:49:50] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 02:49:50,694 INFO services.notifications: Background notification completed
+2026-12-23 02:49:50,704 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:49:50] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 02:50:02,296 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:50:02] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 02:50:02,297 INFO services.notifications: Background notification completed
+2026-12-23 02:50:02,308 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:50:02] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 02:50:04,990 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:50:04] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 02:50:04,991 INFO services.notifications: Background notification completed
+2026-12-23 02:50:07,916 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:50:07] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 02:50:07,917 INFO services.notifications: Background notification completed
+2026-12-23 02:50:22,344 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:50:22] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 02:50:22,345 INFO services.notifications: Background notification completed
+2026-12-23 02:50:23,892 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:50:23] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 02:50:23,893 INFO services.notifications: Background notification completed
+2026-12-23 02:50:25,160 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:50:25] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 02:50:25,167 INFO services.notifications: Background notification completed
+2026-12-23 02:50:26,506 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:50:26] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 02:50:26,508 INFO services.notifications: Background notification completed
+2026-12-23 02:50:28,188 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:50:28] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 02:50:28,197 INFO services.notifications: Background notification completed
+2026-12-23 02:50:29,271 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:50:29] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 02:50:29,272 INFO services.notifications: Background notification completed
+2026-12-23 02:55:03,858 INFO app: Task 2 deleted by user 2
+2026-12-23 02:55:03,860 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:55:03] "DELETE /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 02:55:05,906 INFO app: Task 1 deleted by user 2
+2026-12-23 02:55:05,907 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:55:05] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 02:55:43,425 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:55:43] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 02:55:43,431 INFO services.notifications: Background notification completed
+2026-12-23 02:55:43,445 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:55:43] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 02:55:45,862 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:55:45] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 02:55:45,863 INFO services.notifications: Background notification completed
+2026-12-23 02:55:48,045 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:55:48] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 02:55:48,048 INFO services.notifications: Background notification completed
+2026-12-23 02:56:17,820 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:56:17] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 02:56:17,857 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:56:17] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 02:56:17,860 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:56:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 02:56:17,863 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:56:17] "[36mGET /static/js/board.js HTTP/1.1[0m" 304 -
+2026-12-23 02:56:17,928 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 02:56:17] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 03:16:19,765 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-23 03:16:19,766 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-23 03:16:21,461 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:16:21] "GET /login HTTP/1.1" 200 -
+2026-12-23 03:16:21,765 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:16:21] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-12-23 03:16:21,772 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:16:21] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-23 03:16:21,774 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:16:21] "GET /static/js/auth.js HTTP/1.1" 200 -
+2026-12-23 03:16:24,133 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:16:24] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-12-23 03:17:02,221 INFO app: User 2 authenticated
+2026-12-23 03:17:02,223 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:17:02] "POST /api/auth/login HTTP/1.1" 200 -
+2026-12-23 03:17:02,271 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:17:02] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 03:17:02,327 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:17:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 03:17:02,341 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:17:02] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 03:17:02,343 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:17:02] "GET /static/js/board.js HTTP/1.1" 200 -
+2026-12-23 03:17:02,463 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 03:17:02] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 04:57:24,067 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-23 04:57:24,069 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-23 04:57:25,787 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:25] "GET /login HTTP/1.1" 200 -
+2026-12-23 04:57:26,146 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 04:57:26,154 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:26] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 04:57:26,157 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:26] "[36mGET /static/js/auth.js HTTP/1.1[0m" 304 -
+2026-12-23 04:57:29,483 INFO app: User 2 authenticated
+2026-12-23 04:57:29,484 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:29] "POST /api/auth/login HTTP/1.1" 200 -
+2026-12-23 04:57:29,529 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:29] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 04:57:29,587 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 04:57:29,596 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:29] "GET /static/js/board.js HTTP/1.1" 200 -
+2026-12-23 04:57:29,600 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:29] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 04:57:29,699 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:29] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 04:57:46,233 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:46] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 04:57:46,236 INFO services.notifications: Background notification completed
+2026-12-23 04:57:46,259 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:46] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 04:57:52,529 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:57:52] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 04:58:06,056 INFO app: Task 1 deleted by user 2
+2026-12-23 04:58:06,057 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:06] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 04:58:08,390 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:08] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 04:58:08,396 INFO services.notifications: Background notification completed
+2026-12-23 04:58:09,854 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:09] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 04:58:09,855 INFO services.notifications: Background notification completed
+2026-12-23 04:58:13,766 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:13] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 04:58:13,776 INFO services.notifications: Background notification completed
+2026-12-23 04:58:15,894 INFO app: Task 2 deleted by user 2
+2026-12-23 04:58:15,896 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:15] "DELETE /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 04:58:28,445 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:28] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 04:58:28,451 INFO services.notifications: Background notification completed
+2026-12-23 04:58:28,468 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:28] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 04:58:31,501 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:31] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 04:58:55,888 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:55] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 04:58:55,891 INFO services.notifications: Background notification completed
+2026-12-23 04:58:56,929 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:56] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 04:58:59,410 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:59] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 04:58:59,485 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 04:58:59,489 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:59] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 04:58:59,493 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:59] "[36mGET /static/js/board.js HTTP/1.1[0m" 304 -
+2026-12-23 04:58:59,529 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:58:59] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 04:59:02,097 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:59:02] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 04:59:13,595 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:59:13] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 04:59:13,596 INFO services.notifications: Background notification completed
+2026-12-23 04:59:17,044 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 04:59:17] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 04:59:17,049 INFO services.notifications: Background notification completed
+2026-12-23 05:09:05,383 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-23 05:09:05,385 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-23 05:09:07,118 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:07] "GET /login HTTP/1.1" 200 -
+2026-12-23 05:09:07,402 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:09:07,404 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:07] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:09:07,407 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:07] "[36mGET /static/js/auth.js HTTP/1.1[0m" 304 -
+2026-12-23 05:09:13,216 INFO app: User 2 authenticated
+2026-12-23 05:09:13,218 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:13] "POST /api/auth/login HTTP/1.1" 200 -
+2026-12-23 05:09:13,259 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:13] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 05:09:13,323 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:13] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:09:13,327 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:13] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:09:13,328 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:13] "[36mGET /static/js/board.js HTTP/1.1[0m" 304 -
+2026-12-23 05:09:13,376 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:13] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:09:18,853 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:18] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 05:09:26,992 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:26] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:09:26,994 INFO services.notifications: Background notification completed
+2026-12-23 05:09:27,008 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:27] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:09:34,840 INFO app: Task 1 deleted by user 2
+2026-12-23 05:09:34,846 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:34] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:09:38,684 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:38] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:09:38,686 INFO services.notifications: Background notification completed
+2026-12-23 05:09:44,430 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:44] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 05:09:50,391 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:50] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:09:50,393 INFO services.notifications: Background notification completed
+2026-12-23 05:09:54,293 INFO app: Task 2 deleted by user 2
+2026-12-23 05:09:54,300 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:09:54] "DELETE /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:10:24,259 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:10:24] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:10:24,260 INFO services.notifications: Background notification completed
+2026-12-23 05:10:24,276 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:10:24] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:10:27,596 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:10:27] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 05:10:36,022 INFO app: Task 1 deleted by user 2
+2026-12-23 05:10:36,025 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:10:36] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:17:48,257 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-23 05:17:48,259 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-23 05:17:49,974 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:49] "GET /login HTTP/1.1" 200 -
+2026-12-23 05:17:50,251 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:50] "[36mGET /static/js/auth.js HTTP/1.1[0m" 304 -
+2026-12-23 05:17:50,253 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:17:50,255 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:50] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:17:53,576 INFO app: User 2 authenticated
+2026-12-23 05:17:53,577 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:53] "POST /api/auth/login HTTP/1.1" 200 -
+2026-12-23 05:17:53,618 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:53] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 05:17:53,674 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:17:53,679 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:53] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:17:53,682 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:53] "GET /static/js/board.js HTTP/1.1" 200 -
+2026-12-23 05:17:53,789 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:53] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:17:59,912 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:59] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:17:59,914 INFO services.notifications: Background notification completed
+2026-12-23 05:17:59,928 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:17:59] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:18:18,443 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:18:18] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:18:18,445 INFO services.notifications: Background notification completed
+2026-12-23 05:18:30,717 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:18:30] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:18:30,720 INFO services.notifications: Background notification completed
+2026-12-23 05:18:32,448 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:18:32] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:18:32,451 INFO services.notifications: Background notification completed
+2026-12-23 05:18:35,856 INFO app: Task 1 deleted by user 2
+2026-12-23 05:18:35,862 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:18:35] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:18:57,935 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-23 05:18:57,936 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-23 05:18:59,617 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:18:59] "GET /login HTTP/1.1" 200 -
+2026-12-23 05:18:59,929 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:18:59] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:18:59,931 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:18:59] "[36mGET /static/js/auth.js HTTP/1.1[0m" 304 -
+2026-12-23 05:18:59,932 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:18:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:19:01,689 INFO app: User 2 authenticated
+2026-12-23 05:19:01,691 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:01] "POST /api/auth/login HTTP/1.1" 200 -
+2026-12-23 05:19:01,735 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:01] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 05:19:01,792 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:19:01,798 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:01] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:19:01,807 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:01] "[36mGET /static/js/board.js HTTP/1.1[0m" 304 -
+2026-12-23 05:19:01,927 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:01] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:19:26,295 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:26] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:19:26,296 INFO services.notifications: Background notification completed
+2026-12-23 05:19:26,318 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:26] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:19:47,696 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:47] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:19:47,698 INFO services.notifications: Background notification completed
+2026-12-23 05:19:47,717 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:47] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:19:50,887 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:50] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:19:50,889 INFO services.notifications: Background notification completed
+2026-12-23 05:19:52,032 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:52] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:19:52,033 INFO services.notifications: Background notification completed
+2026-12-23 05:19:52,911 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:52] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:19:52,912 INFO services.notifications: Background notification completed
+2026-12-23 05:19:55,515 INFO app: Task 2 deleted by user 2
+2026-12-23 05:19:55,518 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:19:55] "DELETE /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:19:59,997 INFO app: Task 1 deleted by user 2
+2026-12-23 05:20:00,000 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:20:00] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:20:02,300 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:20:02] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:20:02,302 INFO services.notifications: Background notification completed
+2026-12-23 05:20:02,317 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:20:02] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:20:09,269 INFO app: Task 1 deleted by user 2
+2026-12-23 05:20:09,271 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:20:09] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:27:26,193 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-23 05:27:26,194 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-23 05:27:27,874 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:27] "GET /login HTTP/1.1" 200 -
+2026-12-23 05:27:28,181 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:27:28,184 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:28] "[36mGET /static/js/auth.js HTTP/1.1[0m" 304 -
+2026-12-23 05:27:28,187 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:28] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-12-23 05:27:31,135 INFO app: User 2 authenticated
+2026-12-23 05:27:31,137 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:31] "POST /api/auth/login HTTP/1.1" 200 -
+2026-12-23 05:27:31,170 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:31] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 05:27:31,224 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:27:31,229 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:31] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:27:31,232 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:31] "GET /static/js/board.js HTTP/1.1" 200 -
+2026-12-23 05:27:31,272 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:31] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:27:35,618 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:35] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:27:35,619 INFO services.notifications: Background notification completed
+2026-12-23 05:27:35,638 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:35] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:27:51,096 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:51] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:27:51,098 INFO services.notifications: Background notification completed
+2026-12-23 05:27:52,292 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:52] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:27:52,293 INFO services.notifications: Background notification completed
+2026-12-23 05:27:53,834 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:53] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:27:53,834 INFO services.notifications: Background notification completed
+2026-12-23 05:27:54,626 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:54] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:27:54,626 INFO services.notifications: Background notification completed
+2026-12-23 05:27:55,703 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:27:55] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:27:55,704 INFO services.notifications: Background notification completed
+2026-12-23 05:28:10,307 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:28:10] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:28:10,309 INFO services.notifications: Background notification completed
+2026-12-23 05:28:10,324 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:28:10] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:28:30,251 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:28:30] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:28:30,252 INFO services.notifications: Background notification completed
+2026-12-23 05:28:30,273 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:28:30] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:28:46,840 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:28:46] "PUT /api/tasks/3 HTTP/1.1" 200 -
+2026-12-23 05:28:46,841 INFO services.notifications: Background notification completed
+2026-12-23 05:28:52,004 INFO app: Task 2 deleted by user 2
+2026-12-23 05:28:52,006 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:28:52] "DELETE /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:28:54,391 INFO app: Task 1 deleted by user 2
+2026-12-23 05:28:54,393 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:28:54] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:28:56,474 INFO app: Task 3 deleted by user 2
+2026-12-23 05:28:56,477 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:28:56] "DELETE /api/tasks/3 HTTP/1.1" 200 -
+2026-12-23 05:28:59,477 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:28:59] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:28:59,478 INFO services.notifications: Background notification completed
+2026-12-23 05:28:59,795 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:28:59] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 05:29:05,612 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:29:05] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:29:05,614 INFO services.notifications: Background notification completed
+2026-12-23 05:29:11,729 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:29:11] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:29:11,737 INFO services.notifications: Background notification completed
+2026-12-23 05:29:11,781 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:29:11] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:29:11,783 INFO services.notifications: Background notification completed
+2026-12-23 05:29:32,324 INFO app: Task 1 deleted by user 2
+2026-12-23 05:29:32,329 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:29:32] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:29:42,139 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:29:42] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:29:42,147 INFO services.notifications: Background notification completed
+2026-12-23 05:29:42,165 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:29:42] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 05:29:48,295 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:29:48] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:29:48,297 INFO services.notifications: Background notification completed
+2026-12-23 05:29:54,447 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:29:54] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:29:54,450 INFO services.notifications: Background notification completed
+2026-12-23 05:29:54,491 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:29:54] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:29:54,495 INFO services.notifications: Background notification completed
+2026-12-23 05:31:22,480 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:22] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 05:31:22,547 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:31:22,550 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:22] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:31:22,551 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:22] "[36mGET /static/js/board.js HTTP/1.1[0m" 304 -
+2026-12-23 05:31:22,597 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:22] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:31:24,027 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:24] "GET /admin HTTP/1.1" 200 -
+2026-12-23 05:31:24,085 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:31:24,088 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:24] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:31:24,090 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:24] "GET /static/js/admin.js HTTP/1.1" 200 -
+2026-12-23 05:31:24,112 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:24] "[31m[1mGET /api/admin/users HTTP/1.1[0m" 403 -
+2026-12-23 05:31:26,906 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:26] "[31m[1mGET /api/admin/users HTTP/1.1[0m" 403 -
+2026-12-23 05:31:28,332 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:28] "[31m[1mGET /api/admin/users HTTP/1.1[0m" 403 -
+2026-12-23 05:31:28,831 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:28] "[31m[1mGET /api/admin/users HTTP/1.1[0m" 403 -
+2026-12-23 05:31:29,092 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:29] "[31m[1mGET /api/admin/users HTTP/1.1[0m" 403 -
+2026-12-23 05:31:29,268 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:29] "[31m[1mGET /api/admin/users HTTP/1.1[0m" 403 -
+2026-12-23 05:31:30,271 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:30] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 05:31:30,336 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:31:30,339 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:30] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:31:30,345 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:30] "[36mGET /static/js/board.js HTTP/1.1[0m" 304 -
+2026-12-23 05:31:30,369 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:30] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:31:31,347 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:31] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 05:31:31,408 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:31:31,410 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:31] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:31:31,413 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:31] "[36mGET /static/js/board.js HTTP/1.1[0m" 304 -
+2026-12-23 05:31:31,429 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:31] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:31:32,643 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:32] "GET /dashboard HTTP/1.1" 200 -
+2026-12-23 05:31:32,724 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-12-23 05:31:32,729 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-23 05:31:32,731 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:32] "[36mGET /static/js/board.js HTTP/1.1[0m" 304 -
+2026-12-23 05:31:32,750 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:32] "GET /api/tasks HTTP/1.1" 200 -
+2026-12-23 05:31:43,733 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:43] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:31:43,738 INFO services.notifications: Background notification completed
+2026-12-23 05:31:43,766 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:43] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 05:31:49,852 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:49] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:31:49,854 INFO services.notifications: Background notification completed
+2026-12-23 05:31:55,973 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:55] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:31:55,984 INFO services.notifications: Background notification completed
+2026-12-23 05:31:56,027 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:31:56] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:31:56,028 INFO services.notifications: Background notification completed
+2026-12-23 05:32:29,985 INFO app: Task 2 deleted by user 2
+2026-12-23 05:32:29,987 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:32:29] "DELETE /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:32:31,982 INFO app: Task 1 deleted by user 2
+2026-12-23 05:32:31,984 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:32:31] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:46:06,255 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:46:06] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:46:06,259 INFO services.notifications: Background notification completed
+2026-12-23 05:46:06,282 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:46:06] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 05:46:12,406 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:46:12] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:46:12,409 INFO services.notifications: Background notification completed
+2026-12-23 05:46:18,451 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:46:18] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:46:18,453 INFO services.notifications: Background notification completed
+2026-12-23 05:46:18,497 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:46:18] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:46:18,499 INFO services.notifications: Background notification completed
+2026-12-23 05:47:25,686 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:47:25] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:47:25,693 INFO services.notifications: Background notification completed
+2026-12-23 05:47:25,711 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:47:25] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 05:47:31,847 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:47:31] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:47:31,849 INFO services.notifications: Background notification completed
+2026-12-23 05:47:37,953 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:47:37] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:47:37,957 INFO services.notifications: Background notification completed
+2026-12-23 05:47:37,998 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:47:37] "PUT /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:47:38,000 INFO services.notifications: Background notification completed
+2026-12-23 05:47:48,533 INFO app: Task 1 deleted by user 2
+2026-12-23 05:47:48,538 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:47:48] "DELETE /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:47:50,361 INFO app: Task 2 deleted by user 2
+2026-12-23 05:47:50,362 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:47:50] "DELETE /api/tasks/2 HTTP/1.1" 200 -
+2026-12-23 05:48:20,138 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:48:20] "[35m[1mPOST /api/tasks HTTP/1.1[0m" 201 -
+2026-12-23 05:48:20,140 INFO services.notifications: Background notification completed
+2026-12-23 05:48:20,157 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:48:20] "POST /api/ai/advice HTTP/1.1" 200 -
+2026-12-23 05:48:26,319 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:48:26] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:48:26,324 INFO services.notifications: Background notification completed
+2026-12-23 05:48:32,456 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:48:32] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:48:32,458 INFO services.notifications: Background notification completed
+2026-12-23 05:48:32,509 INFO werkzeug: 127.0.0.1 - - [23/Dec/2026 05:48:32] "PUT /api/tasks/1 HTTP/1.1" 200 -
+2026-12-23 05:48:32,512 INFO services.notifications: Background notification completed

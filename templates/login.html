@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Вход — Napiat{% endblock %}
+{% block content %}
+<section class="auth-wrap"><div class="auth-card">
+  <div class="eyebrow">РАБОЧЕЕ ПРОСТРАНСТВО</div><h1>С возвращением</h1>
+  <p class="muted">Войдите, чтобы продолжить работу над задачами.</p>
+  <form id="loginForm" class="form">
+    <label>Email<input name="email" type="email" placeholder="you@example.com" required></label>
+    <label>Пароль<input name="password" type="password" placeholder="Ваш пароль" required></label>
+    <button class="btn btn-primary" type="submit">Войти</button>
+    <p class="form-message" id="formMessage"></p>
+  </form>
+  <p class="muted center">Нет аккаунта? <a href="/register">Зарегистрироваться</a></p>
+  <p class="hint">Первый запуск: admin@example.com / ChangeMe123! (смените пароль и задайте секреты перед публикацией).</p>
+</div></section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/auth.js') }}"></script>{% endblock %}

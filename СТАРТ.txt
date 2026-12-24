@@ -1,0 +1,9 @@
+Быстрый запуск:
+1) Установите Python 3.10 или новее.
+2) В терминале из папки проекта: pip install -r requirements.txt
+3) Запустите: python app.py
+4) Откройте http://127.0.0.1:5000/login
+5) Учебный вход администратора: admin@example.com / ChangeMe123!
+   Задайте собственные ADMIN_PASSWORD, FLASK_SECRET_KEY и JWT_SECRET_KEY в .env до первого запуска.
+Тесты: pytest -v
+Подробности: README.md

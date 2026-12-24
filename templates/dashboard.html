@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Мои задачи — TaskFlow{% endblock %}
+{% block content %}
+<section class="welcome-row">
+  <div><div class="eyebrow">ВАШЕ ПРОСТРАНСТВО</div><h1>Мои задачи</h1><p class="muted">Планируйте, двигайтесь по этапам и отмечайте результат.</p></div>
+  <div class="toolbar"><button class="btn btn-secondary" id="aiBtn">✦ piatAI</button></div>
+</section>
+<form id="newTaskForm" class="new-task">
+  <input name="title" placeholder="Например: подготовить презентацию..." maxlength="200" req<div class="toolbar"><button class="btn btn-secondary" id="aiBtn">✦ piatAI</button></div>uired>
+  <input name="description" placeholder="Описание (необязательно)">
+  <button class="btn btn-primary">＋ Добавить задачу</button>
+</form>
+<p id="boardMessage" class="form-message"></p>
+<section class="board">
+  <div class="column" data-status="todo"><div class="column-head"><h2>К выполнению</h2><span class="count">0</span></div><div class="task-list" id="todo"></div></div>
+  <div class="column" data-status="in_progress"><div class="column-head"><h2>В работе</h2><span class="count">0</span></div><div class="task-list" id="in_progress"></div></div>
+  <div class="column" data-status="done"><div class="column-head"><h2>Готово</h2><span class="count">0</span></div><div class="task-list" id="done"></div></div>
+</section>
+<div class="modal hidden" id="aiModal"><div class="modal-card"><button class="modal-close" id="closeModal">×</button><div class="eyebrow">TASKFLOW ASSISTANT</div><h2>piatAI</h2><div id="aiResult" class="ai-result">Анализируем ваши задачи…</div></div></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/board.js') }}"></script>{% endblock %}

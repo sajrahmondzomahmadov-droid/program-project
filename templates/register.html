@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Регистрация — Napiat{% endblock %}
+{% block content %}
+<section class="auth-wrap"><div class="auth-card">
+  <div class="eyebrow">НАЧНИТЕ ПЛАНИРОВАТЬ</div><h1>Создать аккаунт</h1>
+  <p class="muted">Организуйте задачи в одном месте.</p>
+  <form id="registerForm" class="form">
+    <label>Имя<input name="username" minlength="2" required placeholder="Ваше имя"></label>
+    <label>Email<input name="email" type="email" required placeholder="you@example.com"></label>
+    <label>Пароль<input name="password" type="password" minlength="8" required placeholder="Минимум 8 символов"></label>
+    <button class="btn btn-primary" type="submit">Зарегистрироваться</button>
+    <p class="form-message" id="formMessage"></p>
+  </form>
+  <p class="muted center">Уже есть аккаунт? <a href="/login">Войти</a></p>
+</div></section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/auth.js') }}"></script>{% endblock %}

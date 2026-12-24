@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Task Manager{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/dashboard">Na<span>piat</span></a>
+    <nav><a href="/dashboard">Доска</a><a href="/admin">Администрирование</a></nav>
+    <div class="top-actions"><span id="currentUser"></span><button class="btn btn-ghost" id="logoutBtn">Выйти</button></div>
+  </header>
+  <main class="page">{% block content %}{% endblock %}</main>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
